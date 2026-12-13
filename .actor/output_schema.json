@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Hacker News signals",
+  "properties": {
+    "stories": {
+      "type": "string",
+      "title": "Story dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

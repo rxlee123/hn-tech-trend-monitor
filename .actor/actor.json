@@ -1,0 +1,109 @@
+{
+  "actorSpecification": 1,
+  "name": "hn-tech-trend-monitor",
+  "title": "Hacker News Tech Trend & Signal Monitor",
+  "description": "Track Hacker News stories by topic, points per hour and discussion engagement.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "signals": {
+          "title": "Signals",
+          "transformation": {
+            "fields": [
+              "id",
+              "title",
+              "author",
+              "feed",
+              "url",
+              "discussionUrl",
+              "domain",
+              "publishedAt",
+              "observedAt",
+              "points",
+              "comments",
+              "pointsPerHour",
+              "engagementRatio",
+              "signalScore",
+              "matchedKeywords",
+              "topics"
+            ]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "id": {
+                "label": "id",
+                "format": "text"
+              },
+              "title": {
+                "label": "title",
+                "format": "text"
+              },
+              "author": {
+                "label": "author",
+                "format": "text"
+              },
+              "feed": {
+                "label": "feed",
+                "format": "text"
+              },
+              "url": {
+                "label": "url",
+                "format": "link"
+              },
+              "discussionUrl": {
+                "label": "discussionUrl",
+                "format": "link"
+              },
+              "domain": {
+                "label": "domain",
+                "format": "text"
+              },
+              "publishedAt": {
+                "label": "publishedAt",
+                "format": "text"
+              },
+              "observedAt": {
+                "label": "observedAt",
+                "format": "text"
+              },
+              "points": {
+                "label": "points",
+                "format": "text"
+              },
+              "comments": {
+                "label": "comments",
+                "format": "text"
+              },
+              "pointsPerHour": {
+                "label": "pointsPerHour",
+                "format": "text"
+              },
+              "engagementRatio": {
+                "label": "engagementRatio",
+                "format": "text"
+              },
+              "signalScore": {
+                "label": "signalScore",
+                "format": "text"
+              },
+              "matchedKeywords": {
+                "label": "matchedKeywords",
+                "format": "text"
+              },
+              "topics": {
+                "label": "topics",
+                "format": "text"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

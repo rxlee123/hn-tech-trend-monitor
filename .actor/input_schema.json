@@ -1,0 +1,73 @@
+{
+  "title": "HN story selection",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "feed": {
+      "default": "top",
+      "enum": [
+        "top",
+        "new",
+        "best",
+        "ask",
+        "show",
+        "search"
+      ],
+      "title": "Feed",
+      "type": "string",
+      "description": "Use search for Algolia, other feeds use Firebase."
+    },
+    "query": {
+      "default": "",
+      "maxLength": 200,
+      "title": "Query",
+      "type": "string",
+      "description": "Search phrase or substring on Firebase. Up to 200 characters.",
+      "editor": "textfield"
+    },
+    "keywords": {
+      "title": "Keywords",
+      "type": "array",
+      "description": "Any matching substring in title or domain, up to 25 terms of 80 characters each.",
+      "editor": "stringList"
+    },
+    "hoursBack": {
+      "default": 72,
+      "maximum": 8760,
+      "minimum": 1,
+      "title": "Hoursback",
+      "type": "integer",
+      "description": "Look back this many hours from run start."
+    },
+    "minPoints": {
+      "default": 0,
+      "maximum": 1000000,
+      "minimum": 0,
+      "title": "Minpoints",
+      "type": "integer",
+      "description": "Minimum story score, inclusive."
+    },
+    "minComments": {
+      "default": 0,
+      "maximum": 1000000,
+      "minimum": 0,
+      "title": "Mincomments",
+      "type": "integer",
+      "description": "Minimum discussion size, inclusive."
+    },
+    "maxItems": {
+      "default": 25,
+      "maximum": 200,
+      "minimum": 1,
+      "title": "Maxitems",
+      "type": "integer",
+      "description": "Stop after this many distinct matches."
+    },
+    "tagTopics": {
+      "default": true,
+      "title": "Tagtopics",
+      "type": "boolean",
+      "description": "Label topics from the title and domain."
+    }
+  }
+}
