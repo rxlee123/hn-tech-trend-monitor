@@ -59,5 +59,4 @@ python main.py
 
 Read local rows under `storage/datasets/default/`. The MIT license covers the code. HN submissions belong to their respective authors.
 
-
-Project site: https://rxlee123.github.io/
+[RannyX on Apify](https://apify.com/rannyx) · [Live data monitors](https://rxlee123.github.io/#apify) · [7-in-1 Developer Suite ($49)](https://rxlee3.gumroad.com/l/memccg)
